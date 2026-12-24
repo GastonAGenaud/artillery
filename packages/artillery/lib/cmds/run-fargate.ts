@@ -159,11 +159,10 @@ RunCommand.flags = {
     description:
       'Comma-separated list of DNS servers for Artillery container. Maps to dnsServers parameter in ECS container definition'
   }),
-  'task-ephemeral-storage': Flags.string({
+  'task-ephemeral-storage': Flags.integer({
     description:
-      'Ephemeral storage in GiB for the worker task. Maps to ephemeralStorage parameter in ECS container definition. Fargate-only.',
-    type: 'integer'
-  } as any),
+      'Ephemeral storage in GiB for the worker task. Maps to ephemeralStorage parameter in ECS container definition. Fargate-only.'
+  }),
 
   'subnet-ids': Flags.string({
     description:
